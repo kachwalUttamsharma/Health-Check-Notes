@@ -6,7 +6,7 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build",
-    "lint": "oxlint --deny no-undef",
+    "lint": "oxlint --deny no-undef --env browser",
     "preview": "vite preview"
   },
   "dependencies": {
